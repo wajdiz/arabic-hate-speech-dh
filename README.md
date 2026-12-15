@@ -1,11 +1,12 @@
 # Companion materials: Chapter 14, Hate Speech Detection in Arabic
 
-Companion files for Activities 2 and 3 of Chapter 14, *Hate Speech Detection in Arabic: Concepts, Resources, and Practical Approaches for Digital Humanities*, in the edited volume *Arabic Digital Humanities*.
+Companion files for the classroom activities of Chapter 14, *Hate Speech Detection in Arabic: Concepts, Resources, and Practical Approaches for Digital Humanities*, in the edited volume *Arabic Digital Humanities*.
 
 ## Files
 
 | File | For | Contents |
 |---|---|---|
+| `ACTIVITIES.md` | Students and instructors | Full instructions for the five seminar activities listed in the chapter |
 | `Activities_2_3.ipynb` | Students and instructors | Colab notebook: loads L-HSAB, draws the prepared sample, computes Cohen's kappa, trains a classifier, compares it with human labels, writes a disagreement sheet |
 | `sample_student.csv` | Students | 30 tweets (10 per L-HSAB label), item ID and text only |
 | `annotation_template.csv` | Students | Columns: `annotator_A`, `annotator_B`, `adjudicated`, `justification` |
